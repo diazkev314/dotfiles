@@ -1,6 +1,6 @@
 [user]
 	name = Kevin Diaz
-	email = developer@kev314.dev
+	email = 102619899+diazkev314@users.noreply.github.com
 	signingkey = ~/.ssh/github.pub
 [gpg]
 	format = ssh
