@@ -48,7 +48,7 @@
 
 ## Which search mode to use for interactive search
 ## Possible values: prefix, fulltext, fuzzy, daemon-fuzzy
-# search_mode = "fuzzy"
+search_mode = "daemon-fuzzy"
 
 ## Which search mode to use when atuin is invoked from a shell up-key binding
 ## The accepted values are identical to those of "search_mode"
@@ -320,11 +320,11 @@ keymap_cursor = { emacs = "blink-block", vim_insert = "blink-bar", vim_normal = 
 
 [daemon]
 ## Enables using the daemon to sync.
-# enabled = false
+enabled = true
 
 ## Automatically start and manage the daemon when needed.
 ## Not compatible with `systemd_socket = true`.
-# autostart = false
+autostart = true
 
 ## How often the daemon should sync in seconds
 # sync_frequency = 300
